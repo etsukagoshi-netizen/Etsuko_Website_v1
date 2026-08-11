@@ -36,7 +36,7 @@ Rebuild Etsuko Tsukagoshi’s personal/professional site (**ラブ＆マリッ�
 | COMMUNITY | `community.html` | Built — stub |
 | LINE@ | `line.html` | Built — needs LINE URL |
 | BOOKS | `books.html` | Built |
-| Blog posts | `blog/*.html` | **Not started** — migrate from etsuko.info archives |
+| Blog posts | `blog/*.html` | **Done** — 112 posts migrated from etsuko.info |
 
 ---
 
@@ -60,7 +60,9 @@ Rebuild Etsuko Tsukagoshi’s personal/professional site (**ラブ＆マリッ�
 
 ### Phase 2 — Content migration
 
-- [ ] Full blog post bodies (verbatim Japanese) from etsuko.info archives
+- [x] Full blog post bodies (verbatim Japanese) from etsuko.info archives — 112 posts
+- [x] Blog images at full WordPress upload resolution (`images/posts/`)
+- [x] Hero/profile images at full resolution
 - [ ] SPEAKING / COMMUNITY / LINE@ pages filled from legacy where missing
 - [ ] Formspree account + replace `YOUR_FORM_ID` in `contact.html`
 - [ ] LINE@ official URL on `line.html`
