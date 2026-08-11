@@ -1,7 +1,7 @@
 # Project Scope — Etsuko Website v1
 
 **Project name:** `Etsuko_Website_v1`  
-**Repository:** GitHub (public)  
+**Repository:** [github.com/etsukagoshi-netizen/Etsuko_Website_v1](https://github.com/etsukagoshi-netizen/Etsuko_Website_v1) (public)  
 **Local path:** `~/Projects/etsukotsukagoshi-website`  
 **Target domain (later):** `etsukotsukagoshi.com` on Cloudflare  
 **Hosting (planned):** Cloudflare Pages (free tier)  
