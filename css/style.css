@@ -1,16 +1,13 @@
-/* ラブ＆マリッジ研究所 — static site styles */
+/* Version B — TOP + Books */
 
 :root {
-  --header-bg: #eaef7;
-  --nav-link: #a5c5f7;
-  --nav-link-hover: #7aabf0;
-  --text: #333333;
-  --text-muted: #666666;
-  --border: #e0e0e0;
-  --date-bg: #f5f5f5;
-  --white: #ffffff;
-  --max-width: 1100px;
-  --font: "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", "Hiragino Kaku Gothic ProN", メイリオ, Meiryo, sans-serif;
+  --bg: #fafaf8;
+  --text: #111111;
+  --muted: #8a8a86;
+  --label: #b0aea8;
+  --cover-bg: #efece6;
+  --serif: "Source Serif 4", "游明朝", YuMincho, "Hiragino Mincho ProN", serif;
+  --sans: "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", "Hiragino Kaku Gothic ProN", sans-serif;
 }
 
 *,
@@ -19,27 +16,18 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+html,
+body {
+  margin: 0;
+  min-height: 100%;
 }
 
 body {
-  margin: 0;
   color: var(--text);
-  font-family: var(--font);
+  font-family: var(--sans);
   font-size: 16px;
   line-height: 1.8;
-  background: var(--white);
-}
-
-a {
-  color: var(--nav-link);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-a:hover {
-  color: var(--nav-link-hover);
+  background: var(--bg);
 }
 
 img {
@@ -48,457 +36,36 @@ img {
   display: block;
 }
 
-/* Header */
 .site-header {
-  background: var(--header-bg);
-  padding: 1rem 1.5rem;
+  padding: 1.5rem 1.75rem;
 }
 
-.header-inner {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-
-.site-logo {
-  font-size: 1.25rem;
-  font-weight: bold;
+.wordmark {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
   color: var(--text);
   text-decoration: none;
 }
 
-.site-logo:hover {
+a.wordmark:hover {
   color: var(--text);
 }
 
-.main-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem 1.25rem;
+.home-page {
+  min-height: 100vh;
 }
 
-.main-nav a {
-  font-size: 0.875rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--nav-link);
-}
-
-.social-nav a {
-  font-size: 0.75rem;
-}
-
-/* Hero slider */
-.hero-slider {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  background: #ddd;
-}
-
-.hero-slider .slides {
-  display: flex;
-  transition: transform 0.5s ease;
-}
-
-.hero-slider .slide {
-  min-width: 100%;
-  flex-shrink: 0;
-}
-
-.hero-slider .slide img {
-  width: 100%;
-  height: auto;
-  max-height: 620px;
-  object-fit: cover;
-  object-position: center;
-}
-
-.post-body img,
-.post-eyecatch {
-  max-width: 100%;
-  height: auto;
-  margin: 1rem 0;
-}
-
-.post-body img.alignleft {
-  float: left;
-  margin: 0.25rem 1.5rem 1rem 0;
-  max-width: 45%;
-}
-
-.post-body::after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-.slider-dots {
-  position: absolute;
-  bottom: 1rem;
-  right: 1.5rem;
-  display: flex;
-  gap: 0.5rem;
-}
-
-.slider-dots button {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  border: none;
-  background: rgba(255, 255, 255, 0.5);
-  cursor: pointer;
-  padding: 0;
-}
-
-.slider-dots button.active {
-  background: #333;
-}
-
-/* Layout */
 .container {
-  max-width: var(--max-width);
+  max-width: 1080px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
-.page-main {
-  padding: 2.5rem 0 4rem;
-}
-
-.section {
-  margin-bottom: 3rem;
-}
-
-.section-title {
-  font-size: 1.125rem;
-  font-weight: normal;
-  margin: 0 0 1.5rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border);
-}
-
-/* News list */
-.news-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.news-list li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.news-date {
-  background: var(--date-bg);
-  padding: 0.25rem 0.75rem;
-  font-size: 0.875rem;
-  white-space: nowrap;
-}
-
-.news-list a {
-  color: var(--text);
-  font-weight: 500;
-}
-
-.news-list a:hover {
-  color: var(--nav-link-hover);
-}
-
-/* Content tiles */
-.content-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.content-tile a {
-  display: block;
-  padding: 1.5rem;
-  border: 1px solid var(--border);
-  color: var(--text);
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.content-tile a:hover {
-  border-color: var(--nav-link);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-}
-
-.content-tile h3 {
-  margin: 0 0 0.5rem;
-  font-size: 1rem;
-  letter-spacing: 0.05em;
-  color: var(--nav-link);
-}
-
-.content-tile p {
-  margin: 0;
-  font-size: 0.9375rem;
-  color: var(--text-muted);
-}
-
-/* Blog cards */
-.blog-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.blog-item {
-  padding: 1.25rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.blog-item a {
-  color: inherit;
-  display: block;
-}
-
-.blog-item a:hover h3 {
-  color: var(--nav-link-hover);
-}
-
-.blog-item h3 {
-  margin: 0.25rem 0 0.5rem;
-  font-size: 1.0625rem;
-  font-weight: 500;
-}
-
-.blog-meta {
-  font-size: 0.875rem;
-  color: var(--text-muted);
-}
-
-.blog-excerpt {
-  margin: 0.5rem 0;
-  font-size: 0.9375rem;
-  color: var(--text-muted);
-}
-
-.blog-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 0.5rem;
-}
-
-.blog-tags span {
-  font-size: 0.75rem;
-  color: var(--nav-link);
-  border: 1px solid var(--date-bg);
-  padding: 0.125rem 0.5rem;
-}
-
-.more-link {
-  display: inline-block;
-  margin-top: 1.5rem;
-  font-size: 0.9375rem;
-}
-
-/* Two-column page layout */
-.page-layout {
-  display: grid;
-  grid-template-columns: 1fr 280px;
-  gap: 3rem;
-  align-items: start;
-}
-
-.page-content h2 {
-  font-size: 1.25rem;
-  font-weight: normal;
-  margin: 0 0 1.5rem;
-}
-
-.page-content h3 {
-  font-size: 1.0625rem;
-  margin: 1.5rem 0 0.75rem;
-}
-
-.page-content p {
-  margin: 0 0 1rem;
-}
-
-.page-content ul {
-  margin: 0 0 1rem;
-  padding-left: 1.25rem;
-}
-
-.sidebar {
-  font-size: 0.9375rem;
-}
-
-.sidebar-section {
-  margin-bottom: 2rem;
-}
-
-.sidebar-section h2 {
-  font-size: 1rem;
-  font-weight: normal;
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.sidebar-section p {
-  margin: 0 0 0.5rem;
-  color: var(--text-muted);
-  line-height: 1.7;
-}
-
-.sidebar-links {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.sidebar-links li {
-  margin-bottom: 0.35rem;
-}
-
-.breadcrumb {
-  font-size: 0.875rem;
-  color: var(--text-muted);
-  margin-bottom: 1.5rem;
-}
-
-.breadcrumb a {
-  color: var(--text-muted);
-}
-
-.profile-photo {
-  max-width: 300px;
-  margin-bottom: 1.5rem;
-}
-
-/* Contact form */
-.contact-form label {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-size: 0.9375rem;
-}
-
-.contact-form input,
-.contact-form textarea {
-  width: 100%;
-  max-width: 480px;
-  padding: 0.625rem 0.75rem;
-  margin-bottom: 1rem;
-  border: 1px solid var(--border);
-  font-family: inherit;
-  font-size: 1rem;
-}
-
-.contact-form textarea {
-  min-height: 160px;
-  resize: vertical;
-}
-
-.contact-form button {
-  background: var(--nav-link);
-  color: var(--white);
-  border: none;
-  padding: 0.75rem 2rem;
-  font-size: 1rem;
-  cursor: pointer;
-  font-family: inherit;
-}
-
-.contact-form button:hover {
-  background: var(--nav-link-hover);
-}
-
-/* Blog post */
-.post-header {
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.post-header h1 {
-  font-size: 1.5rem;
-  font-weight: 500;
-  margin: 0 0 0.75rem;
-  line-height: 1.5;
-}
-
-.post-meta {
-  font-size: 0.875rem;
-  color: var(--text-muted);
-}
-
-.post-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 0.75rem;
-}
-
-.post-tags span {
-  font-size: 0.75rem;
-  color: var(--nav-link);
-}
-
-.post-body h2 {
-  font-size: 1.125rem;
-  font-weight: 500;
-  margin: 2rem 0 1rem;
-}
-
-.post-body p {
-  margin: 0 0 1rem;
-  line-height: 1.9;
-}
-
-.post-body a {
-  text-decoration: underline;
-}
-
-@media (max-width: 768px) {
-  .page-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .header-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .main-nav ul {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
-
-/* Books mock — card grid inspired by isamuthung.com/writings */
-.books-page {
-  background: #fafaf8;
-}
-
-.books-page .site-header {
-  background: #fafaf8;
-  border-bottom: 1px solid #eeeae4;
-}
-
 .books-main {
-  padding-top: 2rem;
-  padding-bottom: 6rem;
+  padding: 2rem 0 6rem;
 }
 
 .books-wrap {
@@ -506,23 +73,23 @@ img {
 }
 
 .books-intro {
-  margin: 2.5rem 0 3.5rem;
+  margin: 1.5rem 0 3.5rem;
 }
 
 .books-intro h1 {
   margin: 0 0 0.75rem;
-  font-family: "Source Serif 4", "游明朝", YuMincho, "Hiragino Mincho ProN", serif;
+  font-family: var(--serif);
   font-size: clamp(2.75rem, 6vw, 4.25rem);
   font-weight: 400;
   letter-spacing: -0.02em;
   line-height: 1.15;
-  color: #111111;
+  color: var(--text);
 }
 
 .books-intro p {
   margin: 0;
   max-width: 36rem;
-  color: #8a8a86;
+  color: var(--muted);
   font-size: 0.975rem;
 }
 
@@ -547,7 +114,7 @@ img {
   margin-bottom: 1rem;
   overflow: hidden;
   border-radius: 10px;
-  background: #efece6;
+  background: var(--cover-bg);
 }
 
 .book-card-cover img {
@@ -568,16 +135,16 @@ img {
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #b0aea8;
+  color: var(--label);
 }
 
 .book-card-title {
   margin: 0 0 0.5rem;
-  font-family: "Source Serif 4", "游明朝", YuMincho, "Hiragino Mincho ProN", serif;
+  font-family: var(--serif);
   font-size: 1.25rem;
   font-weight: 400;
   line-height: 1.45;
-  color: #1a1a1a;
+  color: var(--text);
 }
 
 .book-card-desc {
