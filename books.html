@@ -4,9 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BOOKS | ラブ＆マリッジ研究所</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
+<body class="books-page">
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="site-logo">ラブ＆マリッジ研究所</a>
@@ -26,23 +29,60 @@
     </div>
   </header>
 
-  <main class="page-main">
-    <div class="container page-layout">
-      <article class="page-content">
-        <nav class="breadcrumb"><a href="/">TOP</a> &gt; BOOKS</nav>
-        <h2>BOOKS</h2>
-        <h3>著書・翻訳書</h3>
-        <ul>
-          <li>著書「国際結婚一年生」（主婦の友社）</li>
-          <li>翻訳書「異性の心を上手に透視する方法」（プレジデント社）</li>
-        </ul>
-      </article>
-      <aside class="sidebar">
-        <div class="sidebar-section">
-          <h2>お問い合わせ</h2>
-          <p><a href="/contact.html">お問い合わせフォーム</a></p>
-        </div>
-      </aside>
+  <main class="page-main books-main">
+    <div class="container books-wrap">
+      <nav class="breadcrumb"><a href="/">TOP</a> &gt; BOOKS</nav>
+      <header class="books-intro">
+        <h1>Books</h1>
+        <p>著書1冊と、翻訳書4冊。表紙をクリックするとAmazonのページが開きます。</p>
+      </header>
+
+      <section class="book-grid" aria-label="著書・翻訳書">
+        <a class="book-card" href="https://amzn.to/4qUBUYq" target="_blank" rel="noopener">
+          <div class="book-card-cover">
+            <img src="/images/books/kokusai-kekkon.jpg" alt="国際結婚一年生 書影" width="350" height="500">
+          </div>
+          <p class="book-card-label">著書</p>
+          <h2 class="book-card-title">国際結婚一年生</h2>
+          <p class="book-card-desc">外国人のカレと結婚するために知っておきたいA to Z。主婦の友社、2010。</p>
+        </a>
+
+        <a class="book-card" href="https://amzn.to/4gODTJk" target="_blank" rel="noopener">
+          <div class="book-card-cover">
+            <img src="/images/books/attached.jpg" alt="異性の心を上手に透視する方法 書影" width="400" height="600">
+          </div>
+          <p class="book-card-label">翻訳</p>
+          <h2 class="book-card-title">異性の心を上手に透視する方法</h2>
+          <p class="book-card-desc">アタッチメント理論から、恋愛とパートナーシップの型を知る。アミール・レバイン、レイチェル・ヘラー／プレジデント社、2016。</p>
+        </a>
+
+        <a class="book-card" href="https://amzn.to/4iawQgr" target="_blank" rel="noopener">
+          <div class="book-card-cover">
+            <img src="/images/books/adler.jpg" alt="アドラー流子育てベーシックブック 書影" width="400" height="600">
+          </div>
+          <p class="book-card-label">翻訳</p>
+          <h2 class="book-card-title">アドラー流子育てベーシックブック</h2>
+          <p class="book-card-desc">子どもの行動はコミュニケーション。信頼関係を築く子育ての基本。キャサリン・J・ボルス／サウザンブックス社、2020。</p>
+        </a>
+
+        <a class="book-card" href="https://amzn.to/4xgQVWd" target="_blank" rel="noopener">
+          <div class="book-card-cover">
+            <img src="/images/books/hokori.jpg" alt="子どもの誇りに灯をともす 書影" width="400" height="600">
+          </div>
+          <p class="book-card-label">翻訳</p>
+          <h2 class="book-card-title">子どもの誇りに灯をともす</h2>
+          <p class="book-card-desc">探究して学びあう、クラフトマンシップの文化をつくる。ロン・バーガー／英治出版、2023。</p>
+        </a>
+
+        <a class="book-card" href="https://amzn.to/4x5wA65" target="_blank" rel="noopener">
+          <div class="book-card-cover">
+            <img src="/images/books/kyodo-yoiku.jpg" alt="ビジネス思考で離婚後の子育ては必ずうまくいく！ 書影" width="400" height="600">
+          </div>
+          <p class="book-card-label">翻訳</p>
+          <h2 class="book-card-title">ビジネス思考で離婚後の子育ては必ずうまくいく！</h2>
+          <p class="book-card-desc">共同親権・共同養育に向けた、子ども中心のガイド。カレン・ボネル、クリスティン・リトル／イーオーエヌブックス、2024。</p>
+        </a>
+      </section>
     </div>
   </main>
 </body>
